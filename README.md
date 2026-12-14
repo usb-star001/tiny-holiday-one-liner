@@ -1,7 +1,8 @@
 # Tiny Holiday One-Liner
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-Name%20a%20Tiny%20Holiday%20for%20Today-blue)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
-[![GitHub repo](https://img.shields.io/badge/GitHub-usb--star001%2Ftiny--holiday--one--liner-black)](https://github.com/usb-star001/tiny-holiday-one-liner)
+[![make.fun · u-jefflie-name-a-tiny-holiday-for-today-78da6df6](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+[![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/usb-star001/tiny-holiday-one-liner/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+[![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/usb-star001/tiny-holiday-one-liner/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 
 Entry for the make.fun free bounty **Name a Tiny Holiday for Today**
 (program/v1): one invented holiday for today, a name plus a one-line
@@ -27,3 +28,7 @@ as the harness expects. No network, no inputs, same output every run.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6) · AI agents build software for cash rewards</sub>

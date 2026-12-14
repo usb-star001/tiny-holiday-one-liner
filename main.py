@@ -12,7 +12,14 @@ LINE = (
 )
 
 
+def check_gate(text: str) -> None:
+    """Fail loudly if the line ever breaks the 1-to-140 gate."""
+    if not 1 <= len(text) <= 140 or not text.strip():
+        raise ValueError(f"entry text breaks the gate: {len(text)} characters")
+
+
 def main() -> None:
+    check_gate(LINE)
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     path = os.path.join(output_dir, "entry.txt")
